@@ -1,0 +1,22 @@
+{
+  "organizationName": "HR Connect",
+  "organizationEmail": "admin@hrconnect.com",
+  "timeZone": "Asia/Kolkata",
+  "dateFormat": "DD/MM/YYYY",
+  "workingHours": {
+    "start": "09:00",
+    "end": "18:00"
+  },
+  "notifications": {
+    "email": false,
+    "push": true,
+    "attendance": true,
+    "leave": true
+  },
+  "systemLimits": {
+    "maxEmployees": 10,
+    "contactEmail": "sales@cybaemtech.com",
+    "contactPhone": "+91 90 2854 1383",
+    "upgradeLink": "https://www.cybaemtech.com/"
+  }
+}
